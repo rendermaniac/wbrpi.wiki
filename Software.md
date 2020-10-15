@@ -1,0 +1,16 @@
+# Drivers
+
+Adafruit circuitpython raspberry pi BMP280 driver
+
+# Remote control
+
+* Python Flask Server
+* Celery for running logging routine
+* * Might require redis for messaging (simpler to install than RabbitMQ)
+
+Pivy RESTful Android app
+
+# Visualization
+
+* Grafana
+* database for grafana
