@@ -1,0 +1,10 @@
+https://www.raspberrypi.org/blog/rocket-man/
+
+Raspberry Pi IOT framework
+http://webiopi.trouch.com/
+
+Influx DB API
+https://docs.influxdata.com/influxdb/v2.0/tools/client-libraries/python/
+
+Install Flask
+https://linoxide.com/ubuntu-how-to/install-flask-python-ubuntu/
