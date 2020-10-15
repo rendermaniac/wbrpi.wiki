@@ -13,4 +13,4 @@ Pivy RESTful Android app
 # Visualization
 
 * Grafana
-* database for grafana
+* InfluxDB for grafana
