@@ -15,3 +15,4 @@ Pivy RESTful Android app
 * Grafana
 https://pimylifeup.com/raspberry-pi-grafana/
 * InfluxDB for grafana
+https://simonhearne.com/2020/pi-influx-grafana/
