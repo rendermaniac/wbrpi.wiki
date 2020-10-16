@@ -2,6 +2,8 @@ https://github.com/moelha/PiX
 
 https://www.raspberrypi.org/blog/rocket-man/
 
+https://nodered.org/docs/getting-started/raspberrypi
+
 Raspberry Pi IOT framework
 http://webiopi.trouch.com/
 
