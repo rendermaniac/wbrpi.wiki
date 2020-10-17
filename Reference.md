@@ -12,3 +12,6 @@ https://docs.influxdata.com/influxdb/v2.0/tools/client-libraries/python/
 
 Install Flask
 https://linoxide.com/ubuntu-how-to/install-flask-python-ubuntu/
+
+Node Red with Grafana
+https://www.youtube.com/watch?v=JdV4x925au0
