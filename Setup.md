@@ -10,4 +10,10 @@ https://www.pibakery.org/
 
 # Setting up as a Wifi access point
 
+Auto create hotspot
+https://www.raspberryconnect.com/projects/65-raspberrypi-hotspot-accesspoints/158-raspberry-pi-auto-wifi-hotspot-switch-direct-connection
+
+Viewing connected devices on Android (not on Google Play store)
+http://karthiksiriapps.blogspot.com/p/ksiri-android-tools.html
+
 
