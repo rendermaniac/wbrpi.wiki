@@ -16,4 +16,10 @@ https://www.raspberryconnect.com/projects/65-raspberrypi-hotspot-accesspoints/15
 Viewing connected devices on Android (not on Google Play store)
 http://karthiksiriapps.blogspot.com/p/ksiri-android-tools.html
 
+Raspberry Config
+
+Enable IC2
+Enable login on boot
+https://www.opentechguides.com/how-to/article/raspberry-pi/134/raspbian-jessie-autologin.html
+
 
